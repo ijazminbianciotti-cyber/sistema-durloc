@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {applyMovement,seedProducts,formatMoney} from '../src/data.js';
+test('un ingreso suma existencias',()=>assert.equal(applyMovement(10,'ingreso',3),13));
+test('una devolución devuelve existencias',()=>assert.equal(applyMovement(10,'devolucion',2),12));
+test('ajustes en ambas direcciones',()=>{assert.equal(applyMovement(10,'ajuste_salida',4),6);assert.equal(applyMovement(10,'ajuste_entrada',4),14)});
+test('impide stock negativo',()=>assert.throws(()=>applyMovement(2,'ajuste_salida',3)));
+test('impide cantidades fraccionarias o negativas',()=>{assert.throws(()=>applyMovement(2,'ingreso',0));assert.throws(()=>applyMovement(2,'ingreso',1.5))});
+test('hay productos ficticios variados',()=>assert.ok(seedProducts.length>=4));
+test('moneda argentina',()=>assert.match(formatMoney(1000),/1\.000/));
