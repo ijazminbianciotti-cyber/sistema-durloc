@@ -1,0 +1,627 @@
+{
+  "empresa": "El Especialista - Materiales Sustentables",
+  "fecha_relevamiento": "2026-12-01",
+  "nota": "Datos semilla parciales. null significa dato desconocido, no stock cero.",
+  "productos": [
+    {
+      "sku": "SOL-035-260",
+      "nombre": "Solera 35 mm",
+      "categoria": "Steel framing",
+      "atributos": {
+        "medida_o_cobertura": "35 mm",
+        "largo": "2.60 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "SOL-060-260",
+      "nombre": "Solera 60 mm",
+      "categoria": "Steel framing",
+      "atributos": {
+        "medida_o_cobertura": "60 mm",
+        "largo": "2.60 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "SOL-100-260",
+      "nombre": "Solera 100 mm",
+      "categoria": "Steel framing",
+      "atributos": {
+        "medida_o_cobertura": "100 mm",
+        "largo": "2.60 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "MON-034-260",
+      "nombre": "Montante 34 mm",
+      "categoria": "Steel framing",
+      "atributos": {
+        "medida_o_cobertura": "34 mm",
+        "largo": "2.60 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "MON-069-260",
+      "nombre": "Montante 69 mm",
+      "categoria": "Steel framing",
+      "atributos": {
+        "medida_o_cobertura": "69 mm",
+        "largo": "2.60 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "MON-099-260",
+      "nombre": "Montante 99 mm",
+      "categoria": "Steel framing",
+      "atributos": {
+        "medida_o_cobertura": "99 mm",
+        "largo": "2.60 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "DUR-120240",
+      "nombre": "Placa Durlock 1.20 x 2.40 m",
+      "categoria": "Placas",
+      "atributos": {
+        "medida_o_cobertura": "1.20 x 2.40 m",
+        "largo": null,
+        "presentacion_o_superficie": "2.88 m2"
+      },
+      "unidad_compra": "placa",
+      "unidad_venta": "placa",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "OSB-120240",
+      "nombre": "Placa OSB 1.20 x 2.40 m",
+      "categoria": "Placas OSB",
+      "atributos": {
+        "medida_o_cobertura": "1.20 x 2.40 m",
+        "largo": null,
+        "presentacion_o_superficie": "2.88 m2"
+      },
+      "unidad_compra": "placa",
+      "unidad_venta": "placa",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "PVC-25-395",
+      "nombre": "Machimbre PVC cobertura 25 cm x 3.95 m",
+      "categoria": "Cielorraso PVC",
+      "atributos": {
+        "medida_o_cobertura": "25 cm",
+        "largo": "3.95 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "placa/tira",
+      "unidad_venta": "placa/tira",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "PVC-25-595",
+      "nombre": "Machimbre PVC cobertura 25 cm x 5.95 m",
+      "categoria": "Cielorraso PVC",
+      "atributos": {
+        "medida_o_cobertura": "25 cm",
+        "largo": "5.95 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "placa/tira",
+      "unidad_venta": "placa/tira",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "PVC-20-400",
+      "nombre": "Machimbre PVC cobertura 20 cm x 4.00 m",
+      "categoria": "Cielorraso PVC",
+      "atributos": {
+        "medida_o_cobertura": "20 cm",
+        "largo": "4.00 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "placa/tira",
+      "unidad_venta": "placa/tira",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "PVC-20-500",
+      "nombre": "Machimbre PVC cobertura 20 cm x 5.00 m",
+      "categoria": "Cielorraso PVC",
+      "atributos": {
+        "medida_o_cobertura": "20 cm",
+        "largo": "5.00 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "placa/tira",
+      "unidad_venta": "placa/tira",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "PVC-20-600",
+      "nombre": "Machimbre PVC cobertura 20 cm x 6.00 m",
+      "categoria": "Cielorraso PVC",
+      "atributos": {
+        "medida_o_cobertura": "20 cm",
+        "largo": "6.00 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "placa/tira",
+      "unidad_venta": "placa/tira",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "PER-PVC-300",
+      "nombre": "Perfil perimetral PVC 3.00 m",
+      "categoria": "Accesorios PVC",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": "3.00 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "UNH-PVC-280",
+      "nombre": "Unión H PVC 2.80 m",
+      "categoria": "Accesorios PVC",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": "2.80 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "ANC-26KG",
+      "nombre": "Membrana líquida AncaFlex 26 kg",
+      "categoria": "Impermeabilización",
+      "atributos": {
+        "medida_o_cobertura": "26 kg",
+        "largo": null,
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "envase",
+      "unidad_venta": "envase",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WALL-KASTOR",
+      "nombre": "Wallpanel exterior Kastor",
+      "categoria": "Revestimientos exterior",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "unidad",
+      "unidad_venta": "unidad",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario_datos_incompletos",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WPC-DECK",
+      "nombre": "Deck WPC",
+      "categoria": "WPC / Decks",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "unidad",
+      "unidad_venta": "unidad",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "confirmado_usuario_datos_incompletos",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-MAS-ANCLA-20",
+      "nombre": "Masilla secado rápido Anclaflex 20 kg",
+      "categoria": "Masillas",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": "20 kg"
+      },
+      "unidad_compra": "balde",
+      "unidad_venta": "balde",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-REVO-970-25",
+      "nombre": "Revestimiento poliuretánico Revoflex 970 AI 25 kg",
+      "categoria": "Revestimientos",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": "25 kg"
+      },
+      "unidad_compra": "envase",
+      "unidad_venta": "envase",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-CHAPA-C27",
+      "nombre": "Chapa acanalada galvanizada calibre 27 ancho 1.10 m",
+      "categoria": "Chapas",
+      "atributos": {
+        "medida_o_cobertura": "1.10 m",
+        "largo": null,
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "metro",
+      "unidad_venta": "metro",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-LATEX-20L",
+      "nombre": "Pintura látex blanca interior/exterior 20 L",
+      "categoria": "Pinturas",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": "20 L"
+      },
+      "unidad_compra": "balde",
+      "unidad_venta": "balde",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-CINTA-ESQ-30",
+      "nombre": "Cinta papel esquinera con fleje aluminio 5 cm x 30 m",
+      "categoria": "Cintas",
+      "atributos": {
+        "medida_o_cobertura": "5 cm",
+        "largo": "30 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "rollo",
+      "unidad_venta": "rollo",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-PARCHE-20",
+      "nombre": "Parche reparación paredes/cielorrasos 20 x 20 cm",
+      "categoria": "Accesorios placas",
+      "atributos": {
+        "medida_o_cobertura": "20 x 20 cm",
+        "largo": null,
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "unidad",
+      "unidad_venta": "unidad",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-PVC-MAROPOR-395",
+      "nombre": "Placa cielorraso PVC simil madera Maropor 3.95 m",
+      "categoria": "Cielorraso PVC",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": "3.95 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "placa",
+      "unidad_venta": "placa",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-MEM-BLANCA-26",
+      "nombre": "Membrana micro caucho Blancaley 26 kg",
+      "categoria": "Impermeabilización",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": "26 kg"
+      },
+      "unidad_compra": "envase",
+      "unidad_venta": "envase",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-MEM-PU-26",
+      "nombre": "Membrana poliuretánica Blancaley 26 kg",
+      "categoria": "Impermeabilización",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": "26 kg"
+      },
+      "unidad_compra": "envase",
+      "unidad_venta": "envase",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-MOLD-M60",
+      "nombre": "Moldura M60 60 x 60 x 2 m Maropor",
+      "categoria": "Molduras",
+      "atributos": {
+        "medida_o_cobertura": "60 x 60 mm",
+        "largo": "2 m",
+        "presentacion_o_superficie": null
+      },
+      "unidad_compra": "barra",
+      "unidad_venta": "barra",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-PISO-DERIN",
+      "nombre": "Piso flotante Derin Oak 8 mm caja x 8 unidades",
+      "categoria": "Pisos",
+      "atributos": {
+        "medida_o_cobertura": "19.7 cm x 1.205 m",
+        "largo": "8 mm",
+        "presentacion_o_superficie": "1.9 m2/caja"
+      },
+      "unidad_compra": "caja",
+      "unidad_venta": "caja",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-PVC-BLANCO-4",
+      "nombre": "Placa PVC blanca Maropor 4 m x 25 cm x 8 mm",
+      "categoria": "Cielorraso PVC",
+      "atributos": {
+        "medida_o_cobertura": "25 cm",
+        "largo": "4 m",
+        "presentacion_o_superficie": "8 mm"
+      },
+      "unidad_compra": "placa",
+      "unidad_venta": "placa",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    },
+    {
+      "sku": "WEB-SIMPLISIMA",
+      "nombre": "Placa Simplísima Durlock interior/exterior 6 mm",
+      "categoria": "Placas",
+      "atributos": {
+        "medida_o_cobertura": null,
+        "largo": null,
+        "presentacion_o_superficie": "6 mm"
+      },
+      "unidad_compra": "placa",
+      "unidad_venta": "placa",
+      "marca": null,
+      "codigo_barras": null,
+      "stock_inicial": null,
+      "stock_minimo": null,
+      "stock_maximo": null,
+      "estado_validacion": "catalogo_web_no_validado",
+      "controla_stock": true,
+      "observaciones": "Stock real no informado; completar tras inventario físico."
+    }
+  ]
+}
