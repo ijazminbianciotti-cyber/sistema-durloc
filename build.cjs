@@ -1,1 +1,1 @@
-const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','style.css','app.js','catalog.js'])fs.copyFileSync(f,'dist/'+f);
+const fs=require('node:fs');const path=require('node:path');process.chdir(__dirname);fs.mkdirSync('dist',{recursive:true});for(const f of ['index.html','style.css','app.js','catalog.js'])fs.copyFileSync(f,path.join('dist',f));if(fs.existsSync('projects'))fs.cpSync('projects','dist/projects',{recursive:true});console.log('Build OK');

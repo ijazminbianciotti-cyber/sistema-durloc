@@ -1,2 +1,8 @@
 # El Especialista v0.2 — demo local
 Descomprimir y subir los archivos a la raíz de sistema-durloc (main). En Vercel seleccionar Other, build npm run build, output dist, root ./ . No requiere dependencias. Abrir index.html para prueba local. No cargar datos reales: almacenamiento local, sin autenticación ni sincronización. Las 36 referencias provienen de los mensajes del usuario; stock y costo desconocidos. Las fotos enlazadas dependen de Durlat; faltan fotos verificadas de algunos artículos. No hay facturación fiscal, envío de invitaciones ni cierre conciliado. Los presupuestos conservan precios históricos; al convertir se revisan precios actuales. Las recomendaciones son orientativas. El catálogo semilla anterior se conserva como referencia en fuentes, no se mezcla automáticamente por posibles duplicados. Para producción se necesita backend transaccional, permisos y pruebas multiusuario.
+
+## Railway (nuevo repositorio)
+Subir el contenido del ZIP a la raíz de un repositorio privado nuevo. En Railway elegir New Project > Deploy from GitHub repo y seleccionar ese repositorio. railway.json configura Railpack, compilación, inicio y healthcheck. En Settings > Networking generar un dominio público. No requiere variables de entorno; Railway asigna PORT. Para probar localmente: npm ci, npm run build, npm start, abrir http://localhost:3000. Esta versión es una demo local, no un sistema multiusuario. No contiene credenciales ni conecta una base de datos. No se ha ejecutado un despliegue real ni un escaneo remoto de Railway.
+
+## Versión 0.3
+Menú consolidado y asistente de proyectos con esquemas conceptuales, cantidades manuales y transferencia al carrito. Datos locales; no usar para operaciones reales compartidas.
